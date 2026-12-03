@@ -25,10 +25,12 @@
 
 ---
 
-## 🏆 GitHub Trophies
+## 📌 Featured Open-Source Project
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Aryan9891&theme=tokyonight&no-frame=true&no-bg=true&margin-w=12&row=1&column=6" alt="GitHub Trophies" />
+  <a href="https://github.com/Aryan9891/prompt-studio">
+    <img src="https://githubreadme-stats.vercel.app/api/pin/?username=Aryan9891&repo=prompt-studio&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7aa2f7&icon_color=7dcfff&text_color=c0caf5" alt="PromptStudio Repo Card"/>
+  </a>
 </p>
 
 ---
@@ -42,19 +44,6 @@
 - 🌱 **Core Arsenal:** TypeScript, React, Next.js, Python, FastAPI, Node.js, C++, CMake, PostgreSQL, Docker, Vitest, Tailwind CSS
 - 🏆 **Honors:** 1st Place Overall Champion @ HackQuest 2.0 (ArogyaGrid Healthcare Engine)
 - 🔐 **Engineering Discipline:** Every commit cryptographically signed with ED25519 (`git commit -S -s`) and gated by local Pre-Push QA.
-
----
-
-## 🏙️ The Contribution Metropolis
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=Aryan9891&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F191693640%3Fv%3D4" alt="Aryan9891 hero visual" width="100%" />
-</p>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/city?username=Aryan9891&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F191693640%3Fv%3D4" alt="Aryan9891 city visual" width="100%" />
-</p>
-<p align="center"><sub>Every skyscraper represents a day of committed code; taller towers reflect peak development velocity. Built with <a href="https://www.gitskins.com/readme-generator">GitSkins</a> Aurora Architecture.</sub></p>
 
 ---
 
@@ -264,17 +253,9 @@ A proven track record of solving real-world issues across industry-standard repo
   <img src="https://streak-stats.demolab.com/?user=Aryan9891&theme=tokyonight&hide_border=true&background=0d1117&ring=7aa2f7&fire=ff9e64&currStreakLabel=7dcfff" alt="GitHub Streak"/>
 </p>
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=Aryan9891&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F191693640%3Fv%3D4" alt="Aryan9891 stats visual" width="100%" />
-</p>
-
 ---
 
 ## 📈 Contribution Activity & Profile Summary
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Aryan9891&theme=tokyo-night&hide_border=true&area=true&bg_color=0d1117&color=7aa2f7&line=7dcfff&point=bb9af7" alt="Contribution Activity Graph" width="100%"/>
-</p>
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Aryan9891&theme=tokyonight" alt="Profile Details" width="100%"/>
@@ -288,11 +269,6 @@ A proven track record of solving real-world issues across industry-standard repo
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Aryan9891&theme=tokyonight" width="49%" alt="Profile Stats Summary"/>
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Aryan9891&theme=tokyonight&utcOffset=5.5" width="49%" alt="Productive Time"/>
-</p>
-
-<!-- GitSkins Landmarks -->
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/projects?username=Aryan9891&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F191693640%3Fv%3D4" alt="Aryan9891 projects visual" width="100%" />
 </p>
 
 ---
@@ -310,11 +286,7 @@ Open to collaborations, open-source systems engineering, and challenging problem
 </p>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=Aryan9891&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F191693640%3Fv%3D4" alt="Aryan9891 social visual" width="100%" />
-</p>
-
-<p align="center">
-  <sub>Aryan Sachin · Tokyo Night & Cyber Aurora Architecture</sub>
+  <sub>Aryan Sachin · Tokyo Night Architecture</sub>
 </p>
 
 <!-- ===================== FOOTER BANNER ===================== -->
