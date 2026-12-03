@@ -1,39 +1,47 @@
-<!-- ===================== HEADER BANNER ===================== -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:162980,100:2C5364&height=230&section=header&text=Aryan%20Sachin&subtitle=Full-Stack%20Architect%20%C2%B7%20AI%2FML%20Systems%20%C2%B7%20Tier-1%20Open-Source%20Engineer&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%"/>
+<!-- ===================== HEADER BANNER (CAPSULE RENDER) ===================== -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:00d4ff&height=230&section=header&text=Aryan%20Sachin&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Architect%20%E2%80%A2%20AI%2FML%20Systems%20%E2%80%A2%20Tier-1%20Open-Source%20Engineer&descAlignY=58&descSize=18" width="100%"/>
 
 <!-- ===================== VISITOR COUNTER & STATUS ===================== -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Aryan9891&label=%F0%9F%91%81%EF%B8%8F%20PROFILE%20VISITORS&color=00d4ff&style=for-the-badge" alt="Profile views"/>
-  <img src="https://img.shields.io/badge/status-shipping%20at%20scale-00ff88?style=for-the-badge&logo=githubactions&logoColor=white" alt="status"/>
-  <img src="https://img.shields.io/badge/focus-systems%20%26%20full--stack-00d4ff?style=for-the-badge&logo=typescript&logoColor=white" alt="focus"/>
-  <img src="https://img.shields.io/badge/open--source-tier--1%20contributor-8957e5?style=for-the-badge&logo=github&logoColor=white" alt="open source"/>
+  <img src="https://komarev.com/ghpvc/?username=Aryan9891&label=PROFILE%20VIEWS&color=7aa2f7&style=for-the-badge" alt="Profile views"/>
+  <img src="https://img.shields.io/badge/Merged%20PRs-34%2B-9ece6a?style=for-the-badge&logo=git&logoColor=white" alt="Merged PRs"/>
+  <img src="https://img.shields.io/badge/Code%20Reviews-106%2B-bb9af7?style=for-the-badge&logo=github&logoColor=white" alt="Code Reviews"/>
+  <img src="https://img.shields.io/badge/GSoC%202027-Active%20Builder-7dcfff?style=for-the-badge&logo=googlesummerofcode&logoColor=white" alt="GSoC 2027"/>
 </p>
 
-<!-- ===================== TYPING ANIMATION ===================== -->
+<!-- ===================== TYPING ANIMATION (TOKYO NIGHT) ===================== -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=800&color=00d4ff&center=true&vCenter=true&width=860&lines=Hi%2C+I'm+Aryan+Sachin+%F0%9F%91%8B;Full-Stack+Architect+%C2%B7+AI%2FML+Systems+%26+Next.js+Engine+Builder+%E2%9A%A1;Tier-1+OSS+Contributor+(Next.js%2C+freeCodeCamp%2C+Airflow%2C+Docusaurus)+%F0%9F%8C%90;Building+PromptStudio+%E2%80%94+100%25+local-first+prompt+workbench+%E2%9A%99%EF%B8%8F;Winner+%40+HackQuest+2.0+(ArogyaGrid+Healthcare+Engine)+%F0%9F%8F%86;Every+PR+verified.+Strict+types+%26+zero+runtime+compromise.+%E2%9C%A8" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=800&color=7AA2F7&center=true&vCenter=true&width=880&lines=Hi%2C+I'm+Aryan+Sachin+%F0%9F%91%8B;Full-Stack+Architect+%E2%80%A2+AI%2FML+Systems+%26+Next.js+Engine+Builder+%E2%9A%A1;34%2B+Merged+PRs+across+Next.js%2C+freeCodeCamp%2C+VS+Code%2C+Google+%26+stdlib-js+%F0%9F%8C%90;106%2B+Technical+Code+Reviews+%E2%80%A2+ED25519+Signed+Commits+%F0%9F%94%90;Building+PromptStudio+%E2%80%94+100%25+local-first+prompt+workbench+%E2%9A%99%EF%B8%8F;Winner+%40+HackQuest+2.0+(ArogyaGrid+Healthcare+Engine)+%F0%9F%8F%86" alt="Typing SVG"/>
 </p>
 
 <!-- ===================== SOCIAL LINKS ===================== -->
 <p align="center">
   <a href="https://www.linkedin.com/in/aryan-sachin-7b2688340/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   &nbsp;
-  <a href="https://github.com/Aryan9891"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://github.com/Aryan9891"><img src="https://img.shields.io/badge/GitHub-1a1b27?style=for-the-badge&logo=github&logoColor=7aa2f7" alt="GitHub"/></a>
   &nbsp;
-  <a href="mailto:aryansachinixd@gmail.com"><img src="https://img.shields.io/badge/Email-00d4ff?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="mailto:aryansachinixd@gmail.com"><img src="https://img.shields.io/badge/Email-7aa2f7?style=for-the-badge&logo=gmail&logoColor=0d1117" alt="Email"/></a>
+</p>
+
+---
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Aryan9891&theme=tokyonight&no-frame=true&no-bg=true&margin-w=12&row=1&column=6" alt="GitHub Trophies" />
 </p>
 
 ---
 
 ## 👤 About Me
 
-> Full-stack software engineer and systems architect dedicated to **high-performance web architecture**, **distributed backend microservices**, **AI/ML prompt heuristics**, and **tier-1 open-source ecosystems**. I care deeply about clean deterministic architecture, strict TypeScript and AST invariants, accessibility standards (WCAG 2.4.7), and shipping resilient software with zero runtime compromise.
+> Full-stack software engineer and systems architect dedicated to **high-performance web architecture**, **distributed backend microservices**, **AI/ML prompt heuristics**, and **tier-1 open-source ecosystems**. I care deeply about clean deterministic architecture, strict TypeScript & C++ invariants, accessibility standards (WCAG 2.4.7), and shipping resilient software with zero runtime compromise.
 
-- 🎯 **Primary Focus:** Next.js App Router Architecture · Distributed Microservices (FastAPI & Node.js) · AI/ML Local-First Engines · Web Accessibility & UI Reliability
-- 💼 **Open Source:** Core contributor across industry-leading ecosystems including **Next.js** (143k+ ★), **freeCodeCamp** (458k+ ★), **Docusaurus** (66k+ ★), **Apache Airflow** (47k+ ★), and **VS Code** (195k+ ★)
-- 🌱 **Core Arsenal:** TypeScript, React, Next.js, Python, FastAPI, Node.js, PostgreSQL, Docker, Vitest, Tailwind CSS
+- 🎯 **Primary Focus:** Next.js App Router Architecture · Distributed Microservices (FastAPI & Node.js) · C++/Numerical Kernels · Web Accessibility & UI Reliability
+- 💼 **Open Source:** **34+ Merged PRs** & **106+ Code Reviews** across **Next.js** (143k+ ★), **freeCodeCamp** (459k+ ★), **VS Code** (196k+ ★), **Bootstrap** (174k+ ★), **Google** (`benchmark`, `highway`, `googletest`, `zx`), **stdlib-js**, **Docusaurus**, **Rocket.Chat**, and **Apache Airflow**
+- 🌱 **Core Arsenal:** TypeScript, React, Next.js, Python, FastAPI, Node.js, C++, CMake, PostgreSQL, Docker, Vitest, Tailwind CSS
 - 🏆 **Honors:** 1st Place Overall Champion @ HackQuest 2.0 (ArogyaGrid Healthcare Engine)
-- ⚡ **Philosophy:** *"Every PR verified. Strict type safety and zero runtime compromise."*
+- 🔐 **Engineering Discipline:** Every commit cryptographically signed with ED25519 (`git commit -S -s`) and gated by local Pre-Push QA.
 
 ---
 
@@ -133,31 +141,31 @@ A proven track record of solving real-world issues across industry-standard repo
 | [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 403.1k ★ | [#13656](https://github.com/EbookFoundation/free-programming-books/pull/13656): Restore 2 dead links via Wayback Machine (#13655) | Python | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square&logo=github) |
 | [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 403.1k ★ | [#13605](https://github.com/EbookFoundation/free-programming-books/pull/13605): feat(es/python): add JJ_PYTHON_BOOK (#13410) | Python | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square&logo=github) |
 | [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 403.1k ★ | [#13546](https://github.com/EbookFoundation/free-programming-books/pull/13546): feat(courses): add Formacao Java Completa to pt_BR courses (#13367) | Python | ![Open](https://img.shields.io/badge/Open%20%2F%20In%20Review-238636?style=flat-square&logo=github) |
-| [avelino/awesome-go](https://github.com/avelino/awesome-go) | 197.2k ★ | [#6896](https://github.com/avelino/awesome-go/pull/6896): feat(devops): add skaffold to DevOps Tools | Go | ![Open](https://img.shields.io/badge/Open%20%2F%20In%20Review-238636?style=flat-square&logo=github) |
-| [avelino/awesome-go](https://github.com/avelino/awesome-go) | 197.2k ★ | [#6893](https://github.com/avelino/awesome-go/pull/6893): feat(utilities): add cast to Utilities | Go | ![Open](https://img.shields.io/badge/Open%20%2F%20In%20Review-238636?style=flat-square&logo=github) |
-| [avelino/awesome-go](https://github.com/avelino/awesome-go) | 197.2k ★ | [#6892](https://github.com/avelino/awesome-go/pull/6892): feat(tui): add color to Advanced Console UIs | Go | ![Open](https://img.shields.io/badge/Open%20%2F%20In%20Review-238636?style=flat-square&logo=github) |
-| [avelino/awesome-go](https://github.com/avelino/awesome-go) | 197.2k ★ | [#6891](https://github.com/avelino/awesome-go/pull/6891): feat(tui): add glow to Advanced Console UIs | Go | ![Open](https://img.shields.io/badge/Open%20%2F%20In%20Review-238636?style=flat-square&logo=github) |
-| [avelino/awesome-go](https://github.com/avelino/awesome-go) | 197.2k ★ | [#6890](https://github.com/avelino/awesome-go/pull/6890): feat(testing): add goleak to Testing Frameworks | Go | ![Open](https://img.shields.io/badge/Open%20%2F%20In%20Review-238636?style=flat-square&logo=github) |
-| [avelino/awesome-go](https://github.com/avelino/awesome-go) | 197.2k ★ | [#6889](https://github.com/avelino/awesome-go/pull/6889): feat(tui): add gum to Advanced Console UIs | Go | ![Open](https://img.shields.io/badge/Open%20%2F%20In%20Review-238636?style=flat-square&logo=github) |
-| [avelino/awesome-go](https://github.com/avelino/awesome-go) | 197.2k ★ | [#6888](https://github.com/avelino/awesome-go/pull/6888): feat(images): add freeze to Images | Go | ![Open](https://img.shields.io/badge/Open%20%2F%20In%20Review-238636?style=flat-square&logo=github) |
-| [avelino/awesome-go](https://github.com/avelino/awesome-go) | 197.2k ★ | [#6887](https://github.com/avelino/awesome-go/pull/6887): feat(devops): add trivy to DevOps Tools | Go | ![Open](https://img.shields.io/badge/Open%20%2F%20In%20Review-238636?style=flat-square&logo=github) |
-| [avelino/awesome-go](https://github.com/avelino/awesome-go) | 197.2k ★ | [#6886](https://github.com/avelino/awesome-go/pull/6886): feat(devops): add distributarepo to DevOps Tools (#5563) | Go | ![Open](https://img.shields.io/badge/Open%20%2F%20In%20Review-238636?style=flat-square&logo=github) |
-| [avelino/awesome-go](https://github.com/avelino/awesome-go) | 197.2k ★ | [#6885](https://github.com/avelino/awesome-go/pull/6885): feat(devops): add fission to DevOps Tools (#5563) | Go | ![Open](https://img.shields.io/badge/Open%20%2F%20In%20Review-238636?style=flat-square&logo=github) |
-| [avelino/awesome-go](https://github.com/avelino/awesome-go) | 197.2k ★ | [#6883](https://github.com/avelino/awesome-go/pull/6883): feat(tui): add puffin to Advanced Console UIs (#5563) | Go | ![Open](https://img.shields.io/badge/Open%20%2F%20In%20Review-238636?style=flat-square&logo=github) |
-| [avelino/awesome-go](https://github.com/avelino/awesome-go) | 197.2k ★ | [#6882](https://github.com/avelino/awesome-go/pull/6882): feat(other): add bitmagnet to Other Software (#5563) | Go | ![Open](https://img.shields.io/badge/Open%20%2F%20In%20Review-238636?style=flat-square&logo=github) |
-| [avelino/awesome-go](https://github.com/avelino/awesome-go) | 197.2k ★ | [#6881](https://github.com/avelino/awesome-go/pull/6881): feat(frameworks): add copper to Web Frameworks (#5563) | Go | ![Open](https://img.shields.io/badge/Open%20%2F%20In%20Review-238636?style=flat-square&logo=github) |
-| [avelino/awesome-go](https://github.com/avelino/awesome-go) | 197.2k ★ | [#6880](https://github.com/avelino/awesome-go/pull/6880): feat(images): add goat to Images (#5563) | Go | ![Open](https://img.shields.io/badge/Open%20%2F%20In%20Review-238636?style=flat-square&logo=github) |
-| [avelino/awesome-go](https://github.com/avelino/awesome-go) | 197.2k ★ | [#6879](https://github.com/avelino/awesome-go/pull/6879): feat(other): add d2 to Other Software (#5563) | Go | ![Open](https://img.shields.io/badge/Open%20%2F%20In%20Review-238636?style=flat-square&logo=github) |
-| [avelino/awesome-go](https://github.com/avelino/awesome-go) | 197.2k ★ | [#6878](https://github.com/avelino/awesome-go/pull/6878): feat(config): add go-env to Configuration (#5563) | Go | ![Open](https://img.shields.io/badge/Open%20%2F%20In%20Review-238636?style=flat-square&logo=github) |
-| [avelino/awesome-go](https://github.com/avelino/awesome-go) | 197.2k ★ | [#6877](https://github.com/avelino/awesome-go/pull/6877): feat(tui): add up to Advanced Console UIs (#5563) | Go | ![Open](https://img.shields.io/badge/Open%20%2F%20In%20Review-238636?style=flat-square&logo=github) |
-| [avelino/awesome-go](https://github.com/avelino/awesome-go) | 197.2k ★ | [#6876](https://github.com/avelino/awesome-go/pull/6876): feat(caches): add ccache to Caches (#5563) | Go | ![Open](https://img.shields.io/badge/Open%20%2F%20In%20Review-238636?style=flat-square&logo=github) |
-| [avelino/awesome-go](https://github.com/avelino/awesome-go) | 197.2k ★ | [#6875](https://github.com/avelino/awesome-go/pull/6875): feat(devops): add ghq to DevOps Tools (#5563) | Go | ![Open](https://img.shields.io/badge/Open%20%2F%20In%20Review-238636?style=flat-square&logo=github) |
-| [avelino/awesome-go](https://github.com/avelino/awesome-go) | 197.2k ★ | [#6874](https://github.com/avelino/awesome-go/pull/6874): feat(devops): add git-xargs to DevOps Tools (#5563) | Go | ![Open](https://img.shields.io/badge/Open%20%2F%20In%20Review-238636?style=flat-square&logo=github) |
-| [microsoft/vscode](https://github.com/microsoft/vscode) | 196.0k ★ | [#346854](https://github.com/microsoft/vscode/pull/346854): fix(terminal): support multiple action view items for create terminal dropdown (#346848) | TypeScript | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square&logo=github) |
-| [microsoft/vscode](https://github.com/microsoft/vscode) | 196.0k ★ | [#348337](https://github.com/microsoft/vscode/pull/348337): fix: render configure link in format and code action on save progress notifications (fixes #348334) | TypeScript | ![Open](https://img.shields.io/badge/Open%20%2F%20In%20Review-238636?style=flat-square&logo=github) |
-| [microsoft/vscode](https://github.com/microsoft/vscode) | 196.0k ★ | [#347273](https://github.com/microsoft/vscode/pull/347273): debt(chat): remove contrib/chat dependencies on contrib/sessions (#346756) | TypeScript | ![Open](https://img.shields.io/badge/Open%20%2F%20In%20Review-238636?style=flat-square&logo=github) |
-| [microsoft/vscode](https://github.com/microsoft/vscode) | 196.0k ★ | [#346210](https://github.com/microsoft/vscode/pull/346210): fix(notebook): avoid exception in updateOutputHeight for removed outputs (#225569) | TypeScript | ![Open](https://img.shields.io/badge/Open%20%2F%20In%20Review-238636?style=flat-square&logo=github) |
-| [microsoft/vscode](https://github.com/microsoft/vscode) | 196.0k ★ | [#343210](https://github.com/microsoft/vscode/pull/343210): docs(design): add consistency-by-default guidance for UI pattern decisions | TypeScript | ![Open](https://img.shields.io/badge/Open%20%2F%20In%20Review-238636?style=flat-square&logo=github) |
+| [avelino/awesome-go](https://github.com/avelino/awesome-go) | 197.3k ★ | [#6896](https://github.com/avelino/awesome-go/pull/6896): feat(devops): add skaffold to DevOps Tools | Go | ![Open](https://img.shields.io/badge/Open%20%2F%20In%20Review-238636?style=flat-square&logo=github) |
+| [avelino/awesome-go](https://github.com/avelino/awesome-go) | 197.3k ★ | [#6893](https://github.com/avelino/awesome-go/pull/6893): feat(utilities): add cast to Utilities | Go | ![Open](https://img.shields.io/badge/Open%20%2F%20In%20Review-238636?style=flat-square&logo=github) |
+| [avelino/awesome-go](https://github.com/avelino/awesome-go) | 197.3k ★ | [#6892](https://github.com/avelino/awesome-go/pull/6892): feat(tui): add color to Advanced Console UIs | Go | ![Open](https://img.shields.io/badge/Open%20%2F%20In%20Review-238636?style=flat-square&logo=github) |
+| [avelino/awesome-go](https://github.com/avelino/awesome-go) | 197.3k ★ | [#6891](https://github.com/avelino/awesome-go/pull/6891): feat(tui): add glow to Advanced Console UIs | Go | ![Open](https://img.shields.io/badge/Open%20%2F%20In%20Review-238636?style=flat-square&logo=github) |
+| [avelino/awesome-go](https://github.com/avelino/awesome-go) | 197.3k ★ | [#6890](https://github.com/avelino/awesome-go/pull/6890): feat(testing): add goleak to Testing Frameworks | Go | ![Open](https://img.shields.io/badge/Open%20%2F%20In%20Review-238636?style=flat-square&logo=github) |
+| [avelino/awesome-go](https://github.com/avelino/awesome-go) | 197.3k ★ | [#6889](https://github.com/avelino/awesome-go/pull/6889): feat(tui): add gum to Advanced Console UIs | Go | ![Open](https://img.shields.io/badge/Open%20%2F%20In%20Review-238636?style=flat-square&logo=github) |
+| [avelino/awesome-go](https://github.com/avelino/awesome-go) | 197.3k ★ | [#6888](https://github.com/avelino/awesome-go/pull/6888): feat(images): add freeze to Images | Go | ![Open](https://img.shields.io/badge/Open%20%2F%20In%20Review-238636?style=flat-square&logo=github) |
+| [avelino/awesome-go](https://github.com/avelino/awesome-go) | 197.3k ★ | [#6887](https://github.com/avelino/awesome-go/pull/6887): feat(devops): add trivy to DevOps Tools | Go | ![Open](https://img.shields.io/badge/Open%20%2F%20In%20Review-238636?style=flat-square&logo=github) |
+| [avelino/awesome-go](https://github.com/avelino/awesome-go) | 197.3k ★ | [#6886](https://github.com/avelino/awesome-go/pull/6886): feat(devops): add distributarepo to DevOps Tools (#5563) | Go | ![Open](https://img.shields.io/badge/Open%20%2F%20In%20Review-238636?style=flat-square&logo=github) |
+| [avelino/awesome-go](https://github.com/avelino/awesome-go) | 197.3k ★ | [#6885](https://github.com/avelino/awesome-go/pull/6885): feat(devops): add fission to DevOps Tools (#5563) | Go | ![Open](https://img.shields.io/badge/Open%20%2F%20In%20Review-238636?style=flat-square&logo=github) |
+| [avelino/awesome-go](https://github.com/avelino/awesome-go) | 197.3k ★ | [#6883](https://github.com/avelino/awesome-go/pull/6883): feat(tui): add puffin to Advanced Console UIs (#5563) | Go | ![Open](https://img.shields.io/badge/Open%20%2F%20In%20Review-238636?style=flat-square&logo=github) |
+| [avelino/awesome-go](https://github.com/avelino/awesome-go) | 197.3k ★ | [#6882](https://github.com/avelino/awesome-go/pull/6882): feat(other): add bitmagnet to Other Software (#5563) | Go | ![Open](https://img.shields.io/badge/Open%20%2F%20In%20Review-238636?style=flat-square&logo=github) |
+| [avelino/awesome-go](https://github.com/avelino/awesome-go) | 197.3k ★ | [#6881](https://github.com/avelino/awesome-go/pull/6881): feat(frameworks): add copper to Web Frameworks (#5563) | Go | ![Open](https://img.shields.io/badge/Open%20%2F%20In%20Review-238636?style=flat-square&logo=github) |
+| [avelino/awesome-go](https://github.com/avelino/awesome-go) | 197.3k ★ | [#6880](https://github.com/avelino/awesome-go/pull/6880): feat(images): add goat to Images (#5563) | Go | ![Open](https://img.shields.io/badge/Open%20%2F%20In%20Review-238636?style=flat-square&logo=github) |
+| [avelino/awesome-go](https://github.com/avelino/awesome-go) | 197.3k ★ | [#6879](https://github.com/avelino/awesome-go/pull/6879): feat(other): add d2 to Other Software (#5563) | Go | ![Open](https://img.shields.io/badge/Open%20%2F%20In%20Review-238636?style=flat-square&logo=github) |
+| [avelino/awesome-go](https://github.com/avelino/awesome-go) | 197.3k ★ | [#6878](https://github.com/avelino/awesome-go/pull/6878): feat(config): add go-env to Configuration (#5563) | Go | ![Open](https://img.shields.io/badge/Open%20%2F%20In%20Review-238636?style=flat-square&logo=github) |
+| [avelino/awesome-go](https://github.com/avelino/awesome-go) | 197.3k ★ | [#6877](https://github.com/avelino/awesome-go/pull/6877): feat(tui): add up to Advanced Console UIs (#5563) | Go | ![Open](https://img.shields.io/badge/Open%20%2F%20In%20Review-238636?style=flat-square&logo=github) |
+| [avelino/awesome-go](https://github.com/avelino/awesome-go) | 197.3k ★ | [#6876](https://github.com/avelino/awesome-go/pull/6876): feat(caches): add ccache to Caches (#5563) | Go | ![Open](https://img.shields.io/badge/Open%20%2F%20In%20Review-238636?style=flat-square&logo=github) |
+| [avelino/awesome-go](https://github.com/avelino/awesome-go) | 197.3k ★ | [#6875](https://github.com/avelino/awesome-go/pull/6875): feat(devops): add ghq to DevOps Tools (#5563) | Go | ![Open](https://img.shields.io/badge/Open%20%2F%20In%20Review-238636?style=flat-square&logo=github) |
+| [avelino/awesome-go](https://github.com/avelino/awesome-go) | 197.3k ★ | [#6874](https://github.com/avelino/awesome-go/pull/6874): feat(devops): add git-xargs to DevOps Tools (#5563) | Go | ![Open](https://img.shields.io/badge/Open%20%2F%20In%20Review-238636?style=flat-square&logo=github) |
+| [microsoft/vscode](https://github.com/microsoft/vscode) | 195.7k ★ | [#346854](https://github.com/microsoft/vscode/pull/346854): fix(terminal): support multiple action view items for create terminal dropdown (#346848) | TypeScript | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square&logo=github) |
+| [microsoft/vscode](https://github.com/microsoft/vscode) | 195.7k ★ | [#348337](https://github.com/microsoft/vscode/pull/348337): fix: render configure link in format and code action on save progress notifications (fixes #348334) | TypeScript | ![Open](https://img.shields.io/badge/Open%20%2F%20In%20Review-238636?style=flat-square&logo=github) |
+| [microsoft/vscode](https://github.com/microsoft/vscode) | 195.7k ★ | [#347273](https://github.com/microsoft/vscode/pull/347273): debt(chat): remove contrib/chat dependencies on contrib/sessions (#346756) | TypeScript | ![Open](https://img.shields.io/badge/Open%20%2F%20In%20Review-238636?style=flat-square&logo=github) |
+| [microsoft/vscode](https://github.com/microsoft/vscode) | 195.7k ★ | [#346210](https://github.com/microsoft/vscode/pull/346210): fix(notebook): avoid exception in updateOutputHeight for removed outputs (#225569) | TypeScript | ![Open](https://img.shields.io/badge/Open%20%2F%20In%20Review-238636?style=flat-square&logo=github) |
+| [microsoft/vscode](https://github.com/microsoft/vscode) | 195.7k ★ | [#343210](https://github.com/microsoft/vscode/pull/343210): docs(design): add consistency-by-default guidance for UI pattern decisions | TypeScript | ![Open](https://img.shields.io/badge/Open%20%2F%20In%20Review-238636?style=flat-square&logo=github) |
 | [twbs/bootstrap](https://github.com/twbs/bootstrap) | 175.1k ★ | [#43435](https://github.com/twbs/bootstrap/pull/43435): refactor(scss): move _datepicker.scss to forms subdirectory (#43429) | JavaScript | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square&logo=github) |
 | [twbs/bootstrap](https://github.com/twbs/bootstrap) | 175.1k ★ | [#43403](https://github.com/twbs/bootstrap/pull/43403): feat(collapse): add .collapse-instant to opt out of transitions | JavaScript | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square&logo=github) |
 | [twbs/bootstrap](https://github.com/twbs/bootstrap) | 175.1k ★ | [#43344](https://github.com/twbs/bootstrap/pull/43344): refactor(visually-hidden): replace deprecated clip with clip-path (#43333) | JavaScript | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square&logo=github) |
@@ -184,7 +192,7 @@ A proven track record of solving real-world issues across industry-standard repo
 | [google/googletest](https://github.com/google/googletest) | 39.8k ★ | [#5136](https://github.com/google/googletest/pull/5136): docs: document GTEST_FLAG_GET and GTEST_FLAG_SET macros | C++ | ![Open](https://img.shields.io/badge/Open%20%2F%20In%20Review-238636?style=flat-square&logo=github) |
 | [google/python-fire](https://github.com/google/python-fire) | 28.2k ★ | [#734](https://github.com/google/python-fire/pull/734): fix: preserve string-hinted argument values without numeric coercion (#733) | Python | ![Open](https://img.shields.io/badge/Open%20%2F%20In%20Review-238636?style=flat-square&logo=github) |
 | [google/python-fire](https://github.com/google/python-fire) | 28.2k ★ | [#729](https://github.com/google/python-fire/pull/729): fix(decorators): avoid mutating original function metadata on functools.wraps | Python | ![Open](https://img.shields.io/badge/Open%20%2F%20In%20Review-238636?style=flat-square&logo=github) |
-| [google/benchmark](https://github.com/google/benchmark) | 10.6k ★ | [#2358](https://github.com/google/benchmark/pull/2358): fix(json_reporter): escape C0 control characters per RFC 8259 | C++ | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square&logo=github) |
+| [google/benchmark](https://github.com/google/benchmark) | 10.5k ★ | [#2358](https://github.com/google/benchmark/pull/2358): fix(json_reporter): escape C0 control characters per RFC 8259 | C++ | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square&logo=github) |
 | [stdlib-js/stdlib](https://github.com/stdlib-js/stdlib) | 6.0k ★ | [#16909](https://github.com/stdlib-js/stdlib/pull/16909): docs: use dedicated zero-dimensional tensor constructor in `ndarray/base/atleast2d` | JavaScript | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square&logo=github) |
 | [stdlib-js/stdlib](https://github.com/stdlib-js/stdlib) | 6.0k ★ | [#16908](https://github.com/stdlib-js/stdlib/pull/16908): docs: use dedicated zero-dimensional tensor constructor in `ndarray/base/atleast1d` | JavaScript | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square&logo=github) |
 | [stdlib-js/stdlib](https://github.com/stdlib-js/stdlib) | 6.0k ★ | [#16848](https://github.com/stdlib-js/stdlib/pull/16848): docs: use dedicated zero-dimensional tensor constructor in `blas/base/ndarray/sger` | JavaScript | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square&logo=github) |
@@ -200,7 +208,7 @@ A proven track record of solving real-world issues across industry-standard repo
 | [google/highway](https://github.com/google/highway) | 6.0k ★ | [#3593](https://github.com/google/highway/pull/3593): build: guard --version-script linker flag for illumos/Solaris (#3580) | C++ | ![Open](https://img.shields.io/badge/Open%20%2F%20In%20Review-238636?style=flat-square&logo=github) |
 | [google/highway](https://github.com/google/highway) | 6.0k ★ | [#3563](https://github.com/google/highway/pull/3563): fix(ops): gate generic Load/StoreInterleaved on non-scalar under HWY_IDE (#3559) | C++ | ![Open](https://img.shields.io/badge/Open%20%2F%20In%20Review-238636?style=flat-square&logo=github) |
 
-*Last auto-updated via GitHub Actions: 2026-12-02 20:11 UTC*
+*Last auto-updated via GitHub Actions: 2026-12-03 08:06 UTC*
 <!-- END_OSS_PRS -->
 
 ---
@@ -245,12 +253,15 @@ A proven track record of solving real-world issues across industry-standard repo
 
 ---
 
-## 📊 Telemetry & GitHub Analytics
+## 📊 Telemetry & GitHub Analytics *(Tokyo Night Theme)*
 
 <p align="center">
-  <img src="https://githubreadme-stats.vercel.app/api?username=Aryan9891&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0F2027" alt="GitHub Stats"/>
-  <img src="https://githubreadme-stats.vercel.app/api/top-langs/?username=Aryan9891&layout=compact&theme=tokyonight&hide_border=true&bg_color=0F2027" alt="Top Languages"/>
-  <img src="https://streak-stats.demolab.com/?user=Aryan9891&theme=tokyonight&hide_border=true&background=0F2027" alt="Streak"/>
+  <img src="https://githubreadme-stats.vercel.app/api?username=Aryan9891&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7aa2f7&icon_color=7dcfff&text_color=c0caf5" height="175" alt="GitHub Stats"/>
+  <img src="https://githubreadme-stats.vercel.app/api/top-langs/?username=Aryan9891&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7aa2f7&text_color=c0caf5" height="175" alt="Top Languages"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Aryan9891&theme=tokyonight&hide_border=true&background=0d1117&ring=7aa2f7&fire=ff9e64&currStreakLabel=7dcfff" alt="GitHub Streak"/>
 </p>
 
 <p align="center">
@@ -259,10 +270,24 @@ A proven track record of solving real-world issues across industry-standard repo
 
 ---
 
-## 📈 Recent Activity Pulse
+## 📈 Contribution Activity & Profile Summary
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Aryan9891&theme=tokyo-night&hide_border=true&area=true&bg_color=0d1117&color=7aa2f7&line=7dcfff&point=bb9af7" alt="Contribution Activity Graph" width="100%"/>
+</p>
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Aryan9891&theme=tokyonight" alt="Profile Details" width="100%"/>
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Aryan9891&theme=tokyonight" width="49%" alt="Repos per Language"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Aryan9891&theme=tokyonight" width="49%" alt="Most Commit Language"/>
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Aryan9891&theme=tokyonight" width="49%" alt="Profile Stats Summary"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Aryan9891&theme=tokyonight&utcOffset=5.5" width="49%" alt="Productive Time"/>
 </p>
 
 <!-- GitSkins Landmarks -->
@@ -277,11 +302,11 @@ A proven track record of solving real-world issues across industry-standard repo
 Open to collaborations, open-source systems engineering, and challenging problems. My inbox is always open!
 
 <p align="center">
-  <a href="mailto:aryansachinixd@gmail.com"><img src="https://img.shields.io/badge/Email-aryansachinixd%40gmail.com-00d4ff?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="mailto:aryansachinixd@gmail.com"><img src="https://img.shields.io/badge/Email-aryansachinixd%40gmail.com-7aa2f7?style=for-the-badge&logo=gmail&logoColor=0d1117" alt="Email"/></a>
   &nbsp;
   <a href="https://www.linkedin.com/in/aryan-sachin-7b2688340/"><img src="https://img.shields.io/badge/LinkedIn-Aryan%20Sachin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   &nbsp;
-  <a href="https://github.com/Aryan9891"><img src="https://img.shields.io/badge/GitHub-Aryan9891-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://github.com/Aryan9891"><img src="https://img.shields.io/badge/GitHub-Aryan9891-1a1b27?style=for-the-badge&logo=github&logoColor=7aa2f7" alt="GitHub"/></a>
 </p>
 
 <p align="center">
@@ -289,8 +314,8 @@ Open to collaborations, open-source systems engineering, and challenging problem
 </p>
 
 <p align="center">
-  <sub>Aryan Sachin · Obsidian & Aurora Architecture</sub>
+  <sub>Aryan Sachin · Tokyo Night & Cyber Aurora Architecture</sub>
 </p>
 
 <!-- ===================== FOOTER BANNER ===================== -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:162980,100:2C5364&height=120&section=footer&text=Thanks%20for%20stopping%20by%20%E2%9C%A8&fontSize=30&fontColor=00d4ff&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:00d4ff&height=120&section=footer&text=Thanks%20for%20stopping%20by%20%E2%9C%A8&fontSize=30&fontColor=7dcfff&animation=fadeIn" width="100%"/>
