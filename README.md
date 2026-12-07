@@ -117,14 +117,37 @@
 
 ---
 
-## 🌐 Featured Open-Source Contributions
+## 🔀 Accepted & Merged Pull Requests (Open Source)
 
-A proven track record of solving real-world issues across industry-standard repositories:
+<p>
+  <img src="https://img.shields.io/badge/OPEN%20SOURCE-374151?style=for-the-badge&logo=git&logoColor=white" alt="Open Source"/><img src="https://img.shields.io/badge/MERGED%20PRS-8957E5?style=for-the-badge" alt="Merged PRs"/>
+</p>
+
+| Pull Request | Organization / Repository | Status | Scope & Technical Domain |
+| :--- | :--- | :---: | :--- |
+| [fix(terminal): support multiple action view items for create terminal dropdown (#346854)](https://github.com/microsoft/vscode/pull/346854) | [microsoft/vscode](https://github.com/microsoft/vscode) | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square&logo=github&logoColor=white) | **TypeScript / Core Terminal UI:** Extended `CreateTerminalActionViewItem` to support multiple action view items in the terminal dropdown. |
+| [docs: document useRouter push/replace void return and useTransition migration (#100420)](https://github.com/vercel/next.js/pull/100420) | [vercel/next.js](https://github.com/vercel/next.js) | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square&logo=github&logoColor=white) | **Next.js / App Router Docs:** Documented canonical `useRouter` void return and `useTransition` migration patterns for Next.js 15+. |
+| [fix(json_reporter): escape C0 control characters per RFC 8259 (#2358)](https://github.com/google/benchmark/pull/2358) | [google/benchmark](https://github.com/google/benchmark) | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square&logo=github&logoColor=white) | **C++ / JSON Serialization:** Fixed C0 control-character escaping in GoogleTest/Benchmark JSON reporter output per RFC 8259. |
+| [build: guard --version-script linker flag for illumos/Solaris (#3593)](https://github.com/google/highway/pull/3593) | [google/highway](https://github.com/google/highway) | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square&logo=github&logoColor=white) | **C++ / Build Tooling:** Guarded `--version-script` linker flags for illumos/Solaris toolchains alongside SIMD IDE gating (`#3563`, `#3524`). |
+| [fix(tooltip): preserve raw string title and content data attributes (#43113)](https://github.com/twbs/bootstrap/pull/43113) | [twbs/bootstrap](https://github.com/twbs/bootstrap) | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square&logo=github&logoColor=white) | **Frontend / Component Core & A11y:** Preserved literal Tooltip/Popover attributes (`#43113`), modernized `visually-hidden` (`#43344`), and added `.collapse-instant` (`#43403`). |
+| [fix(curriculum): reject non-positive amounts in encapsulation validation (#71414)](https://github.com/freeCodeCamp/freeCodeCamp/pull/71414) | [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square&logo=github&logoColor=white) | **Python / Curriculum Validation:** Fixed Python OOP encapsulation validation (`#71414`), memoized recursion (`#71460`), and regex lab specs (`#71072`). |
+| [docs: use dedicated zero-dimensional tensor constructor in ndarray/base/atleast2d (#16909)](https://github.com/stdlib-js/stdlib/pull/16909) | [stdlib-js/stdlib](https://github.com/stdlib-js/stdlib) | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square&logo=github&logoColor=white) | **Numerical BLAS & NDArray:** Migrated `atleast2d`, `atleast1d`, `sger`, `dger`, and `csscal` across 6+ merged PRs to dedicated `tensor0d` constructors. |
+| [feat(search): add Jaro-Winkler typo-tolerant string similarity metric (#620)](https://github.com/TheVicky1/Pact_OS/pull/620) | [TheVicky1/Pact_OS](https://github.com/TheVicky1/Pact_OS) | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square&logo=github&logoColor=white) | **TypeScript / Full-Stack Algorithms:** Shipped 8 merged PRs including Jaro-Winkler search, Base58 token encoding (`#628`), and decimal helpers (`#624`). |
+
+<p align="center">
+  <a href="https://github.com/pulls?q=is%3Apr+author%3AAryan9891+is%3Amerged">
+    🔍 View all merged pull requests and contributions live on GitHub →
+  </a>
+</p>
+
+<details>
+<summary><b>📋 Full Live &gt;1K-Star Open-Source PR Tracker (Merged &amp; Open — Auto-Synced)</b> <i>(Click to expand)</i></summary>
+<br>
 
 <!-- START_OSS_PRS -->
 | Repository | Stars | Pull Request | Language | Status |
 |:---|:---:|:---|:---:|:---:|
-| [morluto/rea](https://github.com/morluto/rea) | 492.2k ★ | [#17937](https://github.com/morluto/rea/pull/17937): test(javascript): add unit tests for javascriptModuleSpecifier | TypeScript | ![Open](https://img.shields.io/badge/Open%20%2F%20In%20Review-238636?style=flat-square&logo=github) |
+| [morluto/rea](https://github.com/morluto/rea) | 492.3k ★ | [#17937](https://github.com/morluto/rea/pull/17937): test(javascript): add unit tests for javascriptModuleSpecifier | TypeScript | ![Open](https://img.shields.io/badge/Open%20%2F%20In%20Review-238636?style=flat-square&logo=github) |
 | [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 460.0k ★ | [#71460](https://github.com/freeCodeCamp/freeCodeCamp/pull/71460): fix(curriculum): allow memoized recursion in Nth Fibonacci Number Calculator lab | TypeScript | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square&logo=github) |
 | [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 460.0k ★ | [#71414](https://github.com/freeCodeCamp/freeCodeCamp/pull/71414): fix(curriculum): reject non-positive amounts in encapsulation lecture validation | TypeScript | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square&logo=github) |
 | [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 460.0k ★ | [#71072](https://github.com/freeCodeCamp/freeCodeCamp/pull/71072): fix(curriculum): clarify instructions in PIN Extractor Step 3 | TypeScript | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square&logo=github) |
@@ -201,8 +224,10 @@ A proven track record of solving real-world issues across industry-standard repo
 | [google/highway](https://github.com/google/highway) | 6.0k ★ | [#3563](https://github.com/google/highway/pull/3563): fix(ops): gate generic Load/StoreInterleaved on non-scalar under HWY_IDE (#3559) | C++ | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square&logo=github) |
 | [google/highway](https://github.com/google/highway) | 6.0k ★ | [#3524](https://github.com/google/highway/pull/3524): docs(quick_reference): add concrete example and lane table for Dup128VecFromValues | C++ | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square&logo=github) |
 
-*Last auto-updated via GitHub Actions: 2026-12-07 16:28 UTC*
+*Last auto-updated via GitHub Actions: 2026-12-07 16:42 UTC*
 <!-- END_OSS_PRS -->
+
+</details>
 
 ---
 
