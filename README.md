@@ -147,10 +147,10 @@
 <!-- START_OSS_PRS -->
 | Repository | Stars | Pull Request | Language | Status |
 |:---|:---:|:---|:---:|:---:|
-| [morluto/rea](https://github.com/morluto/rea) | 495.2k ★ | [#18347](https://github.com/morluto/rea/pull/18347): fix(domain): validate full 16-byte GUID range in formatBinaryGuid | TypeScript | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square&logo=github) |
-| [morluto/rea](https://github.com/morluto/rea) | 495.2k ★ | [#18175](https://github.com/morluto/rea/pull/18175): test(android): cover rejected boot image prefixes | TypeScript | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square&logo=github) |
-| [morluto/rea](https://github.com/morluto/rea) | 495.2k ★ | [#18657](https://github.com/morluto/rea/pull/18657): test(domain): add unit tests for asarNode | TypeScript | ![Open](https://img.shields.io/badge/Open%20%2F%20In%20Review-238636?style=flat-square&logo=github) |
-| [morluto/rea](https://github.com/morluto/rea) | 495.2k ★ | [#17937](https://github.com/morluto/rea/pull/17937): test(javascript): add unit tests for javascriptModuleSpecifier | TypeScript | ![Open](https://img.shields.io/badge/Open%20%2F%20In%20Review-238636?style=flat-square&logo=github) |
+| [morluto/rea](https://github.com/morluto/rea) | 495.3k ★ | [#18347](https://github.com/morluto/rea/pull/18347): fix(domain): validate full 16-byte GUID range in formatBinaryGuid | TypeScript | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square&logo=github) |
+| [morluto/rea](https://github.com/morluto/rea) | 495.3k ★ | [#18175](https://github.com/morluto/rea/pull/18175): test(android): cover rejected boot image prefixes | TypeScript | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square&logo=github) |
+| [morluto/rea](https://github.com/morluto/rea) | 495.3k ★ | [#18657](https://github.com/morluto/rea/pull/18657): test(domain): add unit tests for asarNode | TypeScript | ![Open](https://img.shields.io/badge/Open%20%2F%20In%20Review-238636?style=flat-square&logo=github) |
+| [morluto/rea](https://github.com/morluto/rea) | 495.3k ★ | [#17937](https://github.com/morluto/rea/pull/17937): test(javascript): add unit tests for javascriptModuleSpecifier | TypeScript | ![Open](https://img.shields.io/badge/Open%20%2F%20In%20Review-238636?style=flat-square&logo=github) |
 | [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 460.1k ★ | [#71460](https://github.com/freeCodeCamp/freeCodeCamp/pull/71460): fix(curriculum): allow memoized recursion in Nth Fibonacci Number Calculator lab | TypeScript | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square&logo=github) |
 | [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 460.1k ★ | [#71414](https://github.com/freeCodeCamp/freeCodeCamp/pull/71414): fix(curriculum): reject non-positive amounts in encapsulation lecture validation | TypeScript | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square&logo=github) |
 | [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 460.1k ★ | [#71072](https://github.com/freeCodeCamp/freeCodeCamp/pull/71072): fix(curriculum): clarify instructions in PIN Extractor Step 3 | TypeScript | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square&logo=github) |
@@ -226,7 +226,7 @@
 | [google/highway](https://github.com/google/highway) | 6.0k ★ | [#3563](https://github.com/google/highway/pull/3563): fix(ops): gate generic Load/StoreInterleaved on non-scalar under HWY_IDE (#3559) | C++ | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square&logo=github) |
 | [google/highway](https://github.com/google/highway) | 6.0k ★ | [#3524](https://github.com/google/highway/pull/3524): docs(quick_reference): add concrete example and lane table for Dup128VecFromValues | C++ | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square&logo=github) |
 
-*Last auto-updated via GitHub Actions: 2026-12-10 10:01 UTC*
+*Last auto-updated via GitHub Actions: 2026-12-10 11:40 UTC*
 <!-- END_OSS_PRS -->
 
 </details>
